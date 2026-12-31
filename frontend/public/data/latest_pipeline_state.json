@@ -23997,7 +23997,7 @@
   ],
   "validation": {
     "cycle_id": "CYC_20261231_00z",
-    "validation_timestamp": "2026-12-31T01:17:01.611329+00:00",
+    "validation_timestamp": "2026-12-31T07:30:13.282101+00:00",
     "sensor_source": "ThingSpeak Channel 3424513 (Shivaji Bridge Ultrasonic)",
     "sensor_datum_msl": 549.35,
     "reach_metadata": {
